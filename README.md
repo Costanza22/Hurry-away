@@ -4,6 +4,8 @@ Aplicação web educativa para acompanhar **tempo severo** e **boletins** relaci
 
 Stack: **Next.js 15** (App Router), **React 19**, **TypeScript**, **Tailwind CSS 4**, **Leaflet**.
 
+**Repositório:** [github.com/Costanza22/Hurry-away](https://github.com/Costanza22/Hurry-away)
+
 ---
 
 ## Requisitos funcionais
